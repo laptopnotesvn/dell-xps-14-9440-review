@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://laptopnotesvn.github.io/dell-xps-14-9440-review/sitemap.xml
